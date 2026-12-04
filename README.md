@@ -12,8 +12,6 @@ I'm interested in bridging the gap between AI research and real-world intelligen
 
 ### 📬 Connect with Me
 
-### 📬 Connect with Me
-
 <p align="left">
   <a href="mailto:matteoromilio.pasqual@polimi.it">
     <img src="https://img.shields.io/badge/Email-PoliMi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
