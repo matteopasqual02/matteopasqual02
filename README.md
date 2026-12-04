@@ -12,7 +12,20 @@ I'm interested in bridging the gap between AI research and real-world intelligen
 
 ### 📬 Connect with Me
 
-\<p align="left">   \<a href="mailto\:matteoromilio.pasqual\@polimi.it">     \<img src="[https://img.shields.io/badge/Email-PoliMi-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-PoliMi-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/matteo-romilio-pasqual/](https://www.linkedin.com/in/matteo-romilio-pasqual/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Matteo_Pasqual-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Matteo_Pasqual-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/matteopasqual02](https://github.com/matteopasqual02)">     \<img src="[https://img.shields.io/badge/GitHub-matteopasqual02-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-matteopasqual02-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<img src="[https://img.shields.io/badge/Location-Milan%2C%20Italy-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Milan%2C%20Italy-0078D4?style=for-the-badge\&logo=googlemaps\&logoColor=white)" /> \</p>
+### 📬 Connect with Me
+
+<p align="left">
+  <a href="mailto:matteoromilio.pasqual@polimi.it">
+    <img src="https://img.shields.io/badge/Email-PoliMi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/matteo-romilio-pasqual/">
+    <img src="https://img.shields.io/badge/LinkedIn-Matteo_Pasqual-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/matteopasqual02">
+    <img src="https://img.shields.io/badge/GitHub-matteopasqual02-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Milan%2C%20Italy-0078D4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
 
 ---
 
